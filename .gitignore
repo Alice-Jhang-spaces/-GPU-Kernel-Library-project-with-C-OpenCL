@@ -1,0 +1,8 @@
+build/
+.cache/
+.vscode/
+.idea/
+*.o
+*.a
+*.dSYM/
+.DS_Store
